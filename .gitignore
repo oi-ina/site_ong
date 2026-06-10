@@ -1,0 +1,16 @@
+node_modules
+.DS_Store
+*.log
+.env
+
+# banco de dados (gerado por migrations)
+data/
+server/uploads/
+
+# build de produção
+client/dist
+server/dist
+
+# IDE
+.vscode
+.idea
