@@ -1,12 +1,10 @@
 // Landing page publica. O coracao visual da plataforma.
-// Toca o video introdutorio do Remotion em loop dentro do hero.
+// O hero exibe o logo do Instituto Buko Kaesemodel.
 
 import { Link, useNavigate } from 'react-router-dom';
-import { Player } from '@remotion/player';
 import { motion } from 'framer-motion';
 import { ArrowRight, Microscope, FileSearch, Users2, ShieldCheck, ImagePlus, Network } from 'lucide-react';
 import Logo from '../components/Logo.jsx';
-import IntroVideo, { INTRO_DURATION, INTRO_FPS, INTRO_WIDTH, INTRO_HEIGHT } from '../remotion/IntroVideo.jsx';
 import { useAuth } from '../auth/AuthContext.jsx';
 
 const fade = {
@@ -96,30 +94,23 @@ export default function Landing() {
           </div>
         </motion.div>
 
-        {/* Player Remotion */}
+        {/* Logo do Instituto Buko Kaesemodel */}
         <motion.div
           initial={{ opacity: 0, scale: 0.92 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, ease: 'easeOut', delay: 0.1 }}
           className="relative"
         >
-          <div className="absolute -inset-6 bg-gradient-to-br from-violet2-300/30 to-coral-300/30 rounded-[2.5rem] blur-3xl" />
-          <div className="relative rounded-[2rem] overflow-hidden shadow-2xl border border-white aspect-video">
-            <Player
-              component={IntroVideo}
-              durationInFrames={INTRO_DURATION}
-              compositionWidth={INTRO_WIDTH}
-              compositionHeight={INTRO_HEIGHT}
-              fps={INTRO_FPS}
-              autoPlay
-              loop
-              controls={false}
-              acknowledgeRemotionLicense
-              style={{ width: '100%', height: '100%', display: 'block' }}
+          <div className="absolute -inset-6 bg-gradient-to-br from-sky-200/40 to-blue-200/30 rounded-[2.5rem] blur-3xl" />
+          <div className="relative rounded-[2rem] overflow-hidden shadow-2xl border border-white bg-white" style={{ aspectRatio: '1192 / 851' }}>
+            <img
+              src="/buko-kaesemodel.jpg"
+              alt="Instituto Buko Kaesemodel"
+              className="w-full h-full object-contain"
             />
           </div>
           <div className="text-[11px] text-ink-400 mt-3 text-center">
-            Legenda aqui 
+            Instituto Buko Kaesemodel
           </div>
         </motion.div>
       </section>
