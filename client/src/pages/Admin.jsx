@@ -13,13 +13,13 @@ export default function Admin() {
   return (
     <div className="space-y-6">
       <div>
-        <div className="text-xs uppercase tracking-[0.18em] text-ink-400">Administracao</div>
+        <div className="text-xs uppercase tracking-[0.18em] text-ink-400">Administração</div>
         <h1 className="font-display text-5xl tracking-tight mt-1">Painel da ONG</h1>
       </div>
 
       <div className="flex gap-2 border-b border-ink-100">
         {[
-          { id: 'settings', label: 'Configuracoes', icon: Settings },
+          { id: 'settings', label: 'Configurações', icon: Settings },
           { id: 'professionals', label: 'Profissionais', icon: Users },
           { id: 'audit', label: 'Auditoria', icon: History },
         ].map((t) => (
@@ -63,19 +63,19 @@ function SettingsTab() {
   return (
     <form onSubmit={save} className="space-y-6 max-w-2xl">
       <Card>
-        <CardHeader title="Calculo do escore" subtitle="Limiar a partir do qual o paciente eh marcado como candidato ao teste genetico." />
+        <CardHeader title="Cálculo do score" subtitle="Limiar a partir do qual o paciente é marcado como candidato ao teste genético." />
         <Input
-          label="Limiar do escore (RF16)"
+          label="Score mínimo para encaminhamento"
           type="number"
           step="0.1"
           value={settings.score_threshold || ''}
           onChange={(e) => update('score_threshold', e.target.value)}
-          hint="Em pontos. Valor padrao: 10."
+          hint="Em pontos. Valor de referência: 10."
         />
       </Card>
 
       <Card>
-        <CardHeader title="Contato da ONG" subtitle="Aparece nos relatorios e na landing page." />
+        <CardHeader title="Contato da ONG" subtitle="(aparece nos relatórios e na página inicial)" />
         <div className="space-y-4">
           <Input label="Nome da plataforma" value={settings.platform_name || ''} onChange={(e) => update('platform_name', e.target.value)} />
           <Input label="Email de contato" type="email" value={settings.ong_contact_email || ''} onChange={(e) => update('ong_contact_email', e.target.value)} />

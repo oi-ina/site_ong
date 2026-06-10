@@ -17,12 +17,12 @@ const fade = {
 };
 
 const steps = [
-  { icon: Users2, title: 'Cadastre o paciente', body: 'Busca por CPF, dados basicos, responsavel atual. Funciona pra crianca nova ou retorno.' },
-  { icon: FileSearch, title: 'Responda o escore', body: 'Marque sintomas observados. O calculo ja pondera pelo sexo e mostra o resultado na hora.' },
+  { icon: Users2, title: 'Cadastre o paciente', body: 'Busca por CPF, dados básicos, responsável atual. Funciona para novos pacientes ou acompanhamentos.' },
+  { icon: FileSearch, title: 'Responda o score', body: 'Marque sintomas observados. O cálculo já pondera pelo gênero e mostra o resultado na hora.' },
   { icon: ImagePlus, title: 'Anexe fotos e videos', body: 'Hiperelasticidade nos dedos, face, comportamento — evidencias visuais para a ONG.' },
-  { icon: Network, title: 'Rastreie a familia', body: 'Quando o teste confirma, a mutacao corre pela linha materna ou paterna. Voce mapeia.' },
-  { icon: Microscope, title: 'Encaminhe com criterio', body: 'O teste genetico custa caro. A plataforma ajuda a ONG a indicar quem mais precisa.' },
-  { icon: ShieldCheck, title: 'Tudo auditado', body: 'Senhas com hash, log de alteracoes, controle por perfil. Sigilo dos dados em primeiro lugar.' },
+  { icon: Network, title: 'Rastreamento genético da familia', body: 'Quando o teste confirma, a mutacao corre pela linha materna ou paterna. Voce mapeia.' },
+  { icon: Microscope, title: 'Encaminhe com critérios', body: 'O teste genetico custa caro. A plataforma ajuda a ONG a acolher quem mais precisa.' },
+  { icon: ShieldCheck, title: 'Tudo auditado!', body: 'Senhas com hash, log de alterações, controle por perfil. Sigilo dos dados em primeiro lugar.' },
 ];
 
 export default function Landing() {
@@ -44,7 +44,7 @@ export default function Landing() {
               <Link to="/login" className="text-sm font-medium text-ink-600 hover:text-ink-900 px-3 py-2 rounded-xl">
                 Entrar
               </Link>
-              <Link to="/cadastro" className="text-sm font-medium bg-violet2-600 text-white hover:bg-violet2-700 px-4 py-2 rounded-2xl shadow-soft">
+              <Link to="/cadastro" className="text-sm font-medium bg-blue-600 text-white hover:lightblue2-700 px-4 py-2 rounded-2xl shadow-soft">
                 Criar conta
               </Link>
             </>
@@ -55,37 +55,37 @@ export default function Landing() {
       {/* HERO */}
       <section className="max-w-7xl mx-auto px-8 pt-10 pb-24 grid lg:grid-cols-[1.05fr_1fr] gap-14 items-center">
         <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: 'easeOut' }}>
-          <div className="inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.18em] text-violet2-700 bg-violet2-100 px-3 py-1.5 rounded-full">
-            <span className="w-1.5 h-1.5 rounded-full bg-violet2-500" />
-            Triagem para Sindrome do X Fragil
+          <div className="inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.18em] text-blue2-700 bg-white-100 px-3 py-1.5 rounded-full">
+            <span className="w-1.5 h-1.5 rounded-full bg-blue2-500" />
+            Triagem para Síndrome do X Frágil
           </div>
 
           <h1 className="mt-6 font-display text-[3.5rem] sm:text-[4.5rem] leading-[0.98] tracking-tight">
             A triagem<br/>
-            que <span className="italic text-violet2-700">organiza</span> o<br/>
-            caminho ate o<br/>
-            <span className="italic text-coral-500">teste genetico</span>.
+            que <span className="italic text-blue-700">organiza</span> o<br/>
+            caminho até o<br/>
+            <span className="italic text-blue-500">teste genético</span>.
           </h1>
 
           <p className="mt-7 text-ink-600 text-lg leading-relaxed max-w-xl">
-            Uma plataforma colaborativa para medicos, pedagogos, psicologos e equipes da ONG
-            avaliarem caracteristicas clinicas, marcarem fotos e videos do paciente,
-            e decidirem juntos o melhor momento de encaminhar para o teste genetico confirmatorio.
+            Uma plataforma colaborativa do Instituto Buko Kaesemodel para médicas, pedagogas, psicólogos e profissionais de saúde 
+            a avaliarem características clínicas, analisar fotos e vídeos de pacientes,
+            e decidirem juntos o melhor momento de encaminhar para o teste genético confirmatório.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-3">
             <button
               onClick={() => navigate(user ? '/dashboard' : '/cadastro')}
-              className="inline-flex items-center gap-2 bg-ink-900 text-white px-6 py-3.5 rounded-2xl font-medium hover:bg-violet2-700 transition-colors shadow-soft"
+              className="inline-flex items-center gap-2 bg-ink-900 text-white px-6 py-3.5 rounded-2xl font-medium hover:bg-2-700 transition-colors shadow-soft"
             >
-              {user ? 'Abrir o painel' : 'Comecar agora'}
+              {user ? 'Abrir o painel' : 'Quero me cadastrar agora'}
               <ArrowRight size={18} />
             </button>
             <Link
               to="/login"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl font-medium border border-ink-100 hover:bg-white"
             >
-              Ja tenho conta
+              Já tenho conta!
             </Link>
           </div>
 
@@ -119,7 +119,7 @@ export default function Landing() {
             />
           </div>
           <div className="text-[11px] text-ink-400 mt-3 text-center">
-            Video gerado com Remotion · animacao do cromossomo X
+            Legenda aqui 
           </div>
         </motion.div>
       </section>
@@ -179,10 +179,10 @@ export default function Landing() {
         <div className="max-w-7xl mx-auto px-8 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <div className="flex items-center gap-3">
             <Logo size={28} />
-            <span className="text-xs text-ink-400 ml-3">Construido com cuidado para a Ina + ONG X Fragil</span>
+            <span className="text-xs text-ink-400 ml-3">Construído com cuidado para o Instituto Buko Kaesemodel</span>
           </div>
           <div className="text-xs text-ink-400">
-            Os dados desta plataforma sao sensiveis. Acesso restrito a profissionais autorizados.
+            Os dados desta plataforma são sensíveis. Acesso restrito a profissionais autorizados.
           </div>
         </div>
       </footer>
