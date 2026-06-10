@@ -104,7 +104,7 @@ export default function Landing() {
           className="relative"
         >
           <div className="absolute -inset-6 bg-gradient-to-br from-violet2-300/30 to-coral-300/30 rounded-[2.5rem] blur-3xl" />
-          <div className="relative rounded-[2rem] overflow-hidden shadow-2xl border border-white">
+          <div className="relative rounded-[2rem] overflow-hidden shadow-2xl border border-white aspect-video">
             <Player
               component={IntroVideo}
               durationInFrames={INTRO_DURATION}
@@ -114,7 +114,8 @@ export default function Landing() {
               autoPlay
               loop
               controls={false}
-              style={{ width: '100%', height: 'auto', display: 'block' }}
+              acknowledgeRemotionLicense
+              style={{ width: '100%', height: '100%', display: 'block' }}
             />
           </div>
           <div className="text-[11px] text-ink-400 mt-3 text-center">
