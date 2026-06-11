@@ -118,7 +118,7 @@ export default function Landing() {
       {/* Steps */}
       <section className="max-w-7xl mx-auto px-8 pb-24">
         <motion.div {...fade} className="mb-12 max-w-2xl">
-          <div className="text-xs uppercase tracking-[0.18em] text-ink-400 mb-3">Como funciona</div>
+          <div className="text-xs uppercase tracking-[0.18em] text--400 mb-3">Como funciona</div>
           <h2 className="font-display text-5xl tracking-tight">Um fluxo claro, da suspeita ao encaminhamento.</h2>
         </motion.div>
 
@@ -128,9 +128,9 @@ export default function Landing() {
               key={s.title}
               {...fade}
               transition={{ ...fade.transition, delay: i * 0.05 }}
-              className="surface p-7 hover:shadow-glow hover:border-violet2-200 transition-all"
+              className="surface p-7 hover:shadow-glow hover:border-blue-200 transition-all"
             >
-              <div className="w-11 h-11 rounded-xl bg-violet2-100 text-violet2-700 flex items-center justify-center">
+              <div className="w-11 h-11 rounded-xl bg-blue2-100 text-blue-700 flex items-center justify-center">
                 <s.icon size={20} />
               </div>
               <h3 className="font-display text-2xl tracking-tight mt-4">{s.title}</h3>
@@ -142,25 +142,25 @@ export default function Landing() {
 
       {/* About the syndrome */}
       <section className="max-w-7xl mx-auto px-8 pb-24">
-        <motion.div {...fade} className="surface bg-gradient-to-br from-violet2-700 to-ink-900 text-white border-violet2-700 px-10 py-14 grid lg:grid-cols-2 gap-10 items-center">
+        <motion.div {...fade} className="surface bg-gradient-to-br from-blue-700 to-ink-900 text-white border-violet2-700 px-10 py-14 grid lg:grid-cols-2 gap-10 items-center">
           <div>
             <div className="text-xs uppercase tracking-[0.18em] text-violet2-200 mb-3">Sobre a sindrome</div>
             <h2 className="font-display text-4xl tracking-tight leading-tight">
-              X Fragil eh a causa hereditaria mais comum de deficiencia intelectual.
+              Estudos indicam ser a causa hereditária mais comum de deficiência intelectual e muitas vezes pode estar associada com o autismo.
             </h2>
             <p className="text-white/70 mt-5 leading-relaxed">
-              Causada por uma mutacao no gene FMR1 no cromossomo X. Como meninos tem apenas um X,
-              eles tendem a manifestar a sindrome de forma mais severa.
-              Tracos como face alongada, hipermobilidade dos dedos, dificuldade de aprendizagem e
-              comportamento socialmente atipico aparecem em muitos casos — e sao frequentemente
-              confundidos com TEA (autismo).
+              É causada por uma mutação em um gene (FMR1) que inibe ou reduz a produção de uma 
+              proteína (FMRP) essencial para o desenvolvimento 
+              do sistema nervoso e de várias funções cerebrais.
+              A Síndrome do X Frágil é uma condição genética ainda pouco conhecida e difundida, 
+              que afeta o desenvolvimento intelectual, o comportamento e provoca atrasos na fala.
             </p>
           </div>
           <div className="grid grid-cols-2 gap-4">
             <Stat number="1 em 4 mil" label="meninos afetados" />
             <Stat number="1 em 8 mil" label="meninas afetadas" />
-            <Stat number="~50%" label="dos casos sao confundidos com autismo" />
-            <Stat number="R$ 1.500+" label="custo medio do teste genetico" />
+            <Stat number="~50%" label="dos casos são confundidos com autismo" />
+            <Stat number="R$ 1000+" label="custo médio do teste genético" />
           </div>
         </motion.div>
       </section>

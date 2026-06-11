@@ -14,7 +14,7 @@ function formatCpf(cpf) {
 }
 
 function toCsv(rows) {
-  const headers = ['paciente', 'cpf', 'sexo', 'escore', 'limiar', 'data', 'profissional'];
+  const headers = ['paciente', 'cpf', 'sexo', 'score', 'limiar', 'data', 'profissional'];
   const lines = [headers.join(',')];
   for (const r of rows) {
     lines.push([
@@ -61,7 +61,7 @@ export default function Reports() {
       <div>
         <div className="text-xs uppercase tracking-[0.18em] text-ink-400">Relatorios</div>
         <h1 className="font-display text-5xl tracking-tight mt-1">Encaminhamentos</h1>
-        <p className="text-ink-400 mt-2">Pacientes que ultrapassaram o limiar no escore — candidatos ao teste genetico.</p>
+        <p className="text-ink-400 mt-2">Pacientes que ultrapassaram o limiar no score — candidatos ao teste genetico.</p>
       </div>
 
       <Card>
@@ -76,7 +76,7 @@ export default function Reports() {
       <Card className="p-0 overflow-hidden">
         {rows.length === 0 ? (
           <div className="p-6">
-            <EmptyState title="Nenhum encaminhamento no periodo" description="Ajuste os filtros ou aguarde novos escores." />
+            <EmptyState title="Nenhum encaminhamento no periodo" description="Ajuste os filtros ou aguarde novos scores." />
           </div>
         ) : (
           <table className="w-full text-sm">
@@ -84,7 +84,7 @@ export default function Reports() {
               <tr className="text-xs uppercase tracking-[0.14em] text-ink-400 border-b border-ink-100">
                 <th className="text-left font-medium px-6 py-3">Paciente</th>
                 <th className="text-left font-medium px-6 py-3">CPF</th>
-                <th className="text-left font-medium px-6 py-3">Escore</th>
+                <th className="text-left font-medium px-6 py-3">Score</th>
                 <th className="text-left font-medium px-6 py-3">Profissional</th>
                 <th className="text-left font-medium px-6 py-3">Data</th>
               </tr>

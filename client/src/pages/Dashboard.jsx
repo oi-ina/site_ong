@@ -19,8 +19,8 @@ export default function Dashboard() {
   const cards = [
     { key: 'patients', label: 'Pacientes cadastrados', icon: Users, tone: 'violet' },
     { key: 'referred', label: 'Encaminhados ao teste', icon: AlertTriangle, tone: 'coral' },
-    { key: 'scores', label: 'Escores aplicados', icon: ClipboardList, tone: 'amber' },
-    { key: 'attachments', label: 'Anexos (foto/video)', icon: ImageIcon, tone: 'emerald' },
+    { key: 'scores', label: 'Scores aplicados', icon: ClipboardList, tone: 'amber' },
+    { key: 'attachments', label: 'Anexos (foto/vídeo)', icon: ImageIcon, tone: 'emerald' },
   ];
 
   const toneStyles = {
@@ -36,7 +36,7 @@ export default function Dashboard() {
         <div>
           <div className="text-xs uppercase tracking-[0.18em] text-ink-400">Bem-vindo(a)</div>
           <h1 className="font-display text-5xl tracking-tight mt-1">Ola, {user?.name?.split(' ')[0]}.</h1>
-          <p className="text-ink-400 mt-2">Sua visao geral da triagem hoje.</p>
+          <p className="text-ink-400 mt-2">Sua visão geral da triagem hoje.</p>
         </div>
         <Link to="/pacientes/novo">
           <Button size="lg">+ Novo paciente</Button>
@@ -68,7 +68,7 @@ export default function Dashboard() {
       <Card>
         <CardHeader
           title="Encaminhamentos recentes"
-          subtitle="Pacientes com escore acima do limiar — prioridade para o teste genetico"
+          subtitle="Pacientes com score acima do corte — prioridade para o teste genético"
           action={<Link to="/relatorios" className="text-sm text-violet2-700 inline-flex items-center gap-1 hover:underline">Ver relatorio completo <ArrowUpRight size={14}/></Link>}
         />
 
@@ -95,8 +95,8 @@ export default function Dashboard() {
         ) : (
           <EmptyState
             icon={<Stethoscope size={36} />}
-            title="Nenhum encaminhamento ainda"
-            description="Quando um escore passar do limiar, ele aparece aqui."
+            title="Nenhum encaminhamento por enquanto."
+            description="Quando um score passar da nota de corte, ele aparece aqui."
           />
         )}
       </Card>

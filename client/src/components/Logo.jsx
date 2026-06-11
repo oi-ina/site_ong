@@ -7,12 +7,12 @@ export default function Logo({ size = 36, className = '' }) {
       <svg width={size} height={size} viewBox="0 0 64 64" className="shrink-0">
         <defs>
           <linearGradient id="lg-a" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stopColor="#8e6bff" />
-            <stop offset="1" stopColor="#572ad6" />
+            <stop offset="0" stopColor="#324db7" />
+            <stop offset="1" stopColor="#2a6cd6" />
           </linearGradient>
           <linearGradient id="lg-b" x1="0" y1="1" x2="1" y2="0">
-            <stop offset="0" stopColor="#fb7185" />
-            <stop offset="1" stopColor="#e0496a" />
+            <stop offset="0" stopColor="#d0d0d0" />
+            <stop offset="1" stopColor="#adadad" />
           </linearGradient>
         </defs>
         <rect width="64" height="64" rx="16" fill="url(#lg-a)" />
@@ -27,7 +27,7 @@ export default function Logo({ size = 36, className = '' }) {
       </svg>
       <div className="leading-none">
         <div className="font-display text-[1.35rem] tracking-tight">X Fragil</div>
-        <div className="text-[10px] uppercase tracking-[0.18em] text-ink-400">Triagem clinica</div>
+        <div className="text-[10px] uppercase tracking-[0.18em] text-ink-000">Triagem clinica</div>
       </div>
     </div>
   );

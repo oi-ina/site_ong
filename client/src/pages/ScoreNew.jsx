@@ -1,4 +1,4 @@
-// Wizard de aplicacao do escore.
+// Wizard de aplicacao do score.
 // Conforme Ina: cada sessao pode ser respondida por uma pessoa diferente
 // (profissional, mae, professora por telefone, etc) — o respondente eh registrado.
 
@@ -95,8 +95,8 @@ export default function ScoreNew() {
           <div className="inline-flex w-16 h-16 rounded-2xl bg-emerald-100 text-emerald-700 items-center justify-center mb-6">
             <Check size={32}/>
           </div>
-          <h1 className="font-display text-4xl tracking-tight">Escore registrado</h1>
-          <p className="text-ink-400 mt-2">Resumo da avaliacao:</p>
+          <h1 className="font-display text-4xl tracking-tight">Score registrado</h1>
+          <p className="text-ink-400 mt-2">Resumo da avaliação:</p>
 
           <div className="mt-8 flex justify-center">
             <ScoreMeter value={result.total} max={result.max} threshold={result.threshold} />
@@ -106,15 +106,15 @@ export default function ScoreNew() {
             <div className="mt-8 bg-coral-50 border border-coral-100 rounded-2xl p-5 text-left">
               <div className="font-medium text-coral-600 flex items-center gap-2"><Sparkles size={16}/> Recomendacao</div>
               <p className="text-sm text-ink-600 mt-2">
-                O escore esta acima do limiar configurado. <strong>Considere encaminhar o paciente para o teste genetico confirmatorio</strong>.
-                Antes disso, ajuda a ONG anexar fotos/videos e talvez aplicar um segundo escore com outro acompanhante.
+                O score está acima do limiar configurado. <strong>Considere encaminhar o paciente para o teste genético confirmatório</strong>.
+                Antes disso, ajude o Instituto a anexar fotos/videos e talvez aplicar um segundo score com outro acompanhante.
               </p>
             </div>
           ) : (
             <div className="mt-8 bg-emerald-50 border border-emerald-100 rounded-2xl p-5 text-left">
               <div className="font-medium text-emerald-700 flex items-center gap-2"><Sparkles size={16}/> Resultado</div>
               <p className="text-sm text-ink-600 mt-2">
-                O escore esta abaixo do limiar. Considere acompanhar o paciente e aplicar novos escores no futuro,
+                O score está abaixo do limiar. Considere acompanhar o paciente e aplicar novos scores no futuro,
                 principalmente com outros familiares — o comportamento pode mudar conforme o acompanhante.
               </p>
             </div>
@@ -137,14 +137,14 @@ export default function ScoreNew() {
 
       <div>
         <div className="text-xs uppercase tracking-[0.18em] text-ink-400">Nova avaliacao</div>
-        <h1 className="font-display text-5xl tracking-tight mt-1">Escore — {patient.full_name}</h1>
-        <p className="text-ink-400 mt-2">Marque as caracteristicas observadas. O resultado eh calculado em tempo real.</p>
+        <h1 className="font-display text-5xl tracking-tight mt-1">Score — {patient.full_name}</h1>
+        <p className="text-ink-400 mt-2">Marque as características observadas. O resultado é calculado em tempo real.</p>
       </div>
 
       <div className="grid lg:grid-cols-[1.6fr_1fr] gap-6">
         <div className="space-y-6">
           <Card>
-            <CardHeader title="Quem esta respondendo?" subtitle="Cada respondente pode dar um escore diferente — esse contexto eh importante." />
+            <CardHeader title="Quem esta respondendo?" subtitle="Cada respondente pode dar um score diferente — esse contexto eh importante." />
             <Select label="Tipo de respondente" options={RESPONDENT_TYPES} value={respondent.type} onChange={(e) => setRespondent({ ...respondent, type: e.target.value })} />
 
             {respondent.type === 'familiar_cadastrado' && (
@@ -208,7 +208,7 @@ export default function ScoreNew() {
           </Card>
         </div>
 
-        {/* Painel lateral: preview do escore */}
+        {/* Painel lateral: preview do score */}
         <div className="lg:sticky lg:top-6 self-start">
           <Card>
             <CardHeader title="Preview" subtitle="Resultado em tempo real" />
@@ -217,11 +217,11 @@ export default function ScoreNew() {
             </div>
 
             <Button onClick={submit} loading={saving} className="w-full mt-6" size="lg">
-              Salvar escore
+              Salvar score
             </Button>
 
             <p className="text-xs text-ink-400 mt-3 text-center">
-              O escore eh salvo no prontuario do paciente.
+              O score é salvo no prontuário do paciente.
             </p>
           </Card>
         </div>

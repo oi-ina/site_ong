@@ -1,7 +1,7 @@
 // Prontuario completo do paciente. Tres blocos:
 //  1. Dados + acoes
 //  2. Familia (rastreamento genetico)
-//  3. Historico de escores
+//  3. Historico de scores
 //  4. Anexos (foto/video)
 
 import { useEffect, useRef, useState } from 'react';
@@ -71,8 +71,8 @@ export default function PatientDetail() {
           </div>
         </div>
         <div className="flex items-center gap-2">
-          <Link to={`/pacientes/${id}/escore`}>
-            <Button size="lg"><ClipboardList size={16}/> Novo escore</Button>
+          <Link to={`/pacientes/${id}/score`}>
+            <Button size="lg"><ClipboardList size={16}/> Novo score</Button>
           </Link>
           <Button variant="ghost" onClick={deletePatient}><Trash2 size={14}/> Excluir</Button>
         </div>
@@ -81,7 +81,7 @@ export default function PatientDetail() {
       <div className="grid lg:grid-cols-[1.4fr_1fr] gap-6">
         {/* Coluna esquerda */}
         <div className="space-y-6">
-          {/* Escores */}
+          {/* Scores */}
           <ScoresCard patient={patient} />
           {/* Anexos */}
           <AttachmentsCard patient={patient} onUpload={(files) => uploadFiles(files)} onReload={load} inputRef={fileInputRef} />
@@ -126,16 +126,16 @@ function ScoresCard({ patient }) {
   return (
     <Card>
       <CardHeader
-        title="Historico de escores"
-        subtitle="Cada sessao de avaliacao gera um escore — pelo profissional, pela ONG, por familiares diferentes."
-        action={<Link to={`/pacientes/${patient.id}/escore`}><Button size="sm"><Plus size={14}/> Novo</Button></Link>}
+        title="Historico de scores"
+        subtitle="Cada sessao de avaliacao gera um score — pelo profissional, pela ONG, por familiares diferentes."
+        action={<Link to={`/pacientes/${patient.id}/score`}><Button size="sm"><Plus size={14}/> Novo</Button></Link>}
       />
       {patient.scores.length === 0 ? (
         <EmptyState
           icon={<ClipboardList size={32} />}
-          title="Nenhum escore aplicado"
-          description="Comece a triagem aplicando o primeiro escore. Voce pode aplicar varios ao longo do tempo."
-          action={<Link to={`/pacientes/${patient.id}/escore`}><Button>Aplicar escore</Button></Link>}
+          title="Nenhum score aplicado"
+          description="Comece a triagem aplicando o primeiro score. Voce pode aplicar varios ao longo do tempo."
+          action={<Link to={`/pacientes/${patient.id}/score`}><Button>Aplicar score</Button></Link>}
         />
       ) : (
         <ul className="divide-y divide-ink-100">
@@ -143,7 +143,7 @@ function ScoresCard({ patient }) {
             <li key={s.id} className="py-3 flex items-center justify-between">
               <div>
                 <div className="font-medium">
-                  Escore {s.total_score} <span className="text-ink-400 text-sm font-normal">/ limiar {s.threshold_used}</span>
+                  score {s.total_score} <span className="text-ink-400 text-sm font-normal">/ limiar {s.threshold_used}</span>
                 </div>
                 <div className="text-xs text-ink-400">
                   {s.respondent_type === 'profissional' && `Por ${s.professional_name}`}

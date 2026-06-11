@@ -27,19 +27,19 @@ export default function Login() {
 
   return (
     <div className="min-h-screen grid lg:grid-cols-[1.1fr_1fr]">
-      <div className="hidden lg:flex flex-col justify-between p-12 bg-gradient-to-br from-violet2-700 to-ink-900 text-white">
+      <div className="hidden lg:flex flex-col justify-between p-12 bg-gradient-to-br from-blue-700 to-ink-900 text-white">
         <Link to="/"><Logo /></Link>
         <div>
           <h2 className="font-display text-5xl leading-tight tracking-tight">
-            Triagem,<br/>escore,<br/>encaminhamento.
+            Triagem,<br/>score,<br/>encaminhamento.
           </h2>
           <p className="text-white/60 mt-6 max-w-md">
-            Entre para registrar uma nova avaliacao, anexar evidencias e acompanhar a jornada do paciente
-            ate o teste genetico.
+            Entre para registrar uma nova avaliaçao, anexar evidências e acompanhar a jornada do paciente
+            até o teste genético.
           </p>
         </div>
         <div className="text-xs text-white/40">
-          ONG X Fragil · Plataforma multiprofissional
+          Instituto Buko Kaesemodel · Plataforma multiprofissional
         </div>
       </div>
 
@@ -68,7 +68,7 @@ export default function Login() {
               required
             />
 
-            {error && <div className="text-sm text-coral-600 bg-coral-50 border border-coral-100 rounded-xl px-3 py-2">{error}</div>}
+            {error && <div className="text-sm text-blue-600 bg-vle-50 border border-blue-100 rounded-xl px-3 py-2">{error}</div>}
 
             <Button type="submit" loading={loading} className="w-full">
               Entrar

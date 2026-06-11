@@ -112,7 +112,7 @@ export default function PatientNew() {
         <Card className="mt-5">
           <CardHeader
             title="Responsavel principal"
-            subtitle="Quem normalmente acompanha o paciente. Em cada escore voce pode indicar um responsavel diferente."
+            subtitle="Quem normalmente acompanha o paciente. Em cada score voce pode indicar um responsavel diferente."
           />
           <div className="grid sm:grid-cols-2 gap-4">
             <Input label="Nome do responsavel" value={form.primary_caregiver_name} onChange={(e) => update('primary_caregiver_name', e.target.value)} />

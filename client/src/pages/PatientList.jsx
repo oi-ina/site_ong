@@ -73,7 +73,7 @@ export default function PatientList() {
                 <th className="text-left font-medium px-6 py-3">Paciente</th>
                 <th className="text-left font-medium px-6 py-3">CPF</th>
                 <th className="text-left font-medium px-6 py-3">Sexo</th>
-                <th className="text-left font-medium px-6 py-3">Ultimo escore</th>
+                <th className="text-left font-medium px-6 py-3">Ultimo score</th>
                 <th className="text-left font-medium px-6 py-3">Situacao</th>
               </tr>
             </thead>
@@ -96,7 +96,7 @@ export default function PatientList() {
                         <span className="font-display text-lg">{p.last_score.total_score}</span>
                         <span className="text-xs text-ink-400">/ limiar {p.last_score.threshold_used}</span>
                       </div>
-                    ) : <span className="text-xs text-ink-400">sem escore</span>}
+                    ) : <span className="text-xs text-ink-400">sem score</span>}
                   </td>
                   <td className="px-6 py-3"><StatusBadge status={p.status} /></td>
                 </tr>
