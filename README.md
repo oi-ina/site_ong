@@ -24,8 +24,8 @@
 ## ⌬ Em três linhas
 
 ```bash
-git clone https://github.com/oi-ina/plataforma_sindromeX_fragil.git
-cd plataforma_sindromeX_fragil
+git clone https://github.com/oi-ina/plataforma-x-fragil.git
+cd plataforma-x-fragil
 npm install && npm run start
 ```
 
@@ -146,7 +146,7 @@ npx remotion render src/remotion/IntroVideo.jsx IntroVideo out/intro.mp4
 #### Monorepo com npm workspaces
 
 ```
-plataforma_sindromeX_fragil/
+plataforma-x-fragil/
 ├── client/                        React + Vite + Tailwind + Remotion
 │   ├── src/
 │   │   ├── pages/                 ⟵ uma página por rota
